@@ -25,10 +25,10 @@ function Projects() {
             <ProjectCard
               imgPath={chatify}
               isBlog={false}
-              title="Chatify"
-              description="Personal Chat Room or Workspace to share resources and hangout with friends build with react.js, Material-UI, and Firebase. Have features which allows user for realtime messaging, image sharing as well as supports reactions on messages."
-              ghLink="https://github.com/soumyajit4419/Chatify"
-              demoLink="https://chatify-49.web.app/"
+              title="Event Management System"
+              description="Developed a full-stack Event Management System using React, Flask, SQLite, REST APIs, and M-Pesa integration, designed to streamline event discovery, registration, and management. The platform enables users to browse and join events, organizers to create and monitor their own, and administrators to oversee users, tickets, and analytics through secure, data-driven dashboards. Integrated M-Pesa payment processing ensures seamless and secure ticket purchases, while the system maintains strong database integrity and cross-platform compatibility for a smooth user experience."
+              ghLink="https://github.com/Samuel-soita/Event-management-system"
+              demoLink="https://event-management-system-rosy-delta.vercel.app/"
             />
           </Col>
 
@@ -36,10 +36,10 @@ function Projects() {
             <ProjectCard
               imgPath={bitsOfCode}
               isBlog={false}
-              title="Bits-0f-C0de"
-              description="My personal blog page build with Next.js and Tailwind Css which takes the content from makdown files and renders it using Next.js. Supports dark mode and easy to write blogs using markdown."
-              ghLink="https://github.com/soumyajit4419/Bits-0f-C0de"
-              demoLink="https://blogs.soumya-jit.tech/"
+              title="HBS Bazaar E-commerce Website"
+              description="Developed HBS Bazaar, a modern and responsive e-commerce web application built with Vanilla JavaScript, CSS3, and JSON Server, featuring real-time product listings, category filters, customer reviews, and dynamic cart management. The platform integrates REST APIs for seamless data flow and includes complete e-commerce functionality such as checkout and order tracking. Designed with modular, reusable UI components and optimized through asynchronous fetch operations and efficient CSS layouts, HBS Bazaar delivers fast performance, scalability, and an engaging user experience."
+              ghLink="https://github.com/Samuel-soita/HBS-Bazaar"
+              demoLink="https://hbs-bazaar.vercel.app/"
             />
           </Col>
 
@@ -47,10 +47,10 @@ function Projects() {
             <ProjectCard
               imgPath={editor}
               isBlog={false}
-              title="Editor.io"
-              description="Online code and markdown editor build with react.js. Online Editor which supports html, css, and js code with instant view of website. Online markdown editor for building README file which supports GFM, Custom Html tags with toolbar and instant preview.Both the editor supports auto save of work using Local Storage"
-              ghLink="https://github.com/soumyajit4419/Editor.io"
-              demoLink="https://editor.soumya-jit.tech/"              
+              title="Chess Game"
+              description="This project is a Python Chess Game developed using Pygame and SQLite, showcasing the integration of Object-Oriented Programming (OOP) principles with interactive game logic and persistent data management. It demonstrates how to implement CRUD (Create, Read, Update, Delete) operations to handle player data, game history, and scores, providing a real-world example of combining Python’s backend capabilities with engaging, visually interactive gameplay."
+              ghLink="https://github.com/Samuel-soita/chessgame"
+              demoLink="COMING SOON"              
             />
           </Col>
 
@@ -58,10 +58,10 @@ function Projects() {
             <ProjectCard
               imgPath={leaf}
               isBlog={false}
-              title="Plant AI"
-              description="Used the plant disease dataset from Kaggle and trained a image classifer model using 'PyTorch' framework using CNN and Transfer Learning with 38 classes of various plant leaves. The model was successfully able to detect diseased and healthy leaves of 14 unique plants. I was able to achieve an accuracy of 98% by using Resnet34 pretrained model."
-              ghLink="https://github.com/soumyajit4419/Plant_AI"
-              demoLink="https://plant49-ai.herokuapp.com/"
+              title=""
+              description=""
+              ghLink=""
+              demoLink=""
             />
           </Col>
 
@@ -69,10 +69,9 @@ function Projects() {
             <ProjectCard
               imgPath={suicide}
               isBlog={false}
-              title="Ai For Social Good"
-              description="Using 'Natural Launguage Processing' for the detection of suicide-related posts and user's suicide ideation in cyberspace  and thus helping in sucide prevention."
-              ghLink="https://github.com/soumyajit4419/AI_For_Social_Good"
-              // demoLink="https://www.youtube.com/watch?v=dQw4w9WgXcQ&ab_channel=RickAstley" <--------Please include a demo link here
+              title=""
+              description=""
+              ghLink=""
             />
           </Col>
 
@@ -80,11 +79,10 @@ function Projects() {
             <ProjectCard
               imgPath={emotion}
               isBlog={false}
-              title="Face Recognition and Emotion Detection"
-              description="Trained a CNN classifier using 'FER-2013 dataset' with Keras and tensorflow backened. The classifier sucessfully predicted the various types of emotions of human. And the highest accuracy obtained with the model was 60.1%.
-              Then used Open-CV to detect the face in an image and then pass the face to the classifer to predict the emotion of a person."
-              ghLink="https://github.com/soumyajit4419/Face_And_Emotion_Detection"
-              // demoLink="https://blogs.soumya-jit.tech/"      <--------Please include a demo link here 
+              title=""
+              description=""
+              ghLink=""
+            
             />
           </Col>
         </Row>
